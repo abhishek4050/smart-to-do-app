@@ -1,0 +1,46 @@
+body {
+    background-color: aquamarine;
+}
+
+.container {
+    display: flex;
+    justify-self: center;
+}
+
+.box {
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    width: 50%;
+    height: auto;
+}
+
+.inp {
+    height: 1.6em;
+}
+
+.addTask {
+    height: 2em;
+    width: 6em;
+    background-color: burlywood;
+}
+
+.inpButton {
+    display: flex;
+}
+
+.taskSpan {
+    margin: 4px 5px 0 0;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: grey;
+    opacity: 0.7;
+}
+
+.tasks {
+    width: 100%;
+    padding: 0;
+    text-wrap: nowrap;
+}
